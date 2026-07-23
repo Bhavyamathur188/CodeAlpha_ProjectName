@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌍 AI Language Translation Tool</h1>
+
+    <div class="input-section">
+
+        <label>Enter Text</label>
+
+        <textarea
+            id="inputText"
+            placeholder="Type text to translate..."
+        ></textarea>
+
+        <p id="charCount">Characters: 0</p>
+
+    </div>
+
+    <div class="language-section">
+
+        <div>
+            <label>Source Language</label>
+            <select id="sourceLang"></select>
+        </div>
+
+        <button id="swapBtn">⇄</button>
+
+        <div>
+            <label>Target Language</label>
+            <select id="targetLang"></select>
+        </div>
+
+    </div>
+
+    <button class="translate-btn" onclick="translateText()">
+        Translate
+    </button>
+
+    <div class="output-section">
+
+        <label>Translated Text</label>
+
+        <textarea
+            id="outputText"
+            readonly
+            placeholder="Translation will appear here..."
+        ></textarea>
+
+    </div>
+
+    <div class="action-buttons">
+
+        <button onclick="copyText()">📋 Copy</button>
+
+        <button onclick="speakText()">🔊 Speak</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
