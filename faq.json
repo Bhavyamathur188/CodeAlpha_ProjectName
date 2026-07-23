@@ -1,0 +1,42 @@
+[
+    {
+        "question":"What is Python?",
+        "answer":"Python is a popular programming language."
+    },
+    {
+        "question":"What is Flask?",
+        "answer":"Flask is a lightweight Python web framework."
+    },
+    {
+        "question":"What is HTML?",
+        "answer":"HTML is used to create webpages."
+    },
+    {
+        "question":"What is CSS?",
+        "answer":"CSS styles webpages."
+    },
+    {
+        "question":"What is JavaScript?",
+        "answer":"JavaScript makes websites interactive."
+    },
+    {
+        "question":"Who created Python?",
+        "answer":"Python was created by Guido van Rossum."
+    },
+    {
+        "question":"What is AI?",
+        "answer":"Artificial Intelligence enables machines to perform tasks requiring human intelligence."
+    },
+    {
+        "question":"What is Machine Learning?",
+        "answer":"Machine Learning is a subset of AI that learns from data."
+    },
+    {
+        "question":"What is Django?",
+        "answer":"Django is a Python web framework."
+    },
+    {
+        "question":"What is ChatGPT?",
+        "answer":"ChatGPT is an AI chatbot developed by OpenAI."
+    }
+]
